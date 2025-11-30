@@ -41,35 +41,7 @@ This backend is production-ready, async, and follows clean architecture with sep
   * Return deadline is near
 * Each user gets a dedicated WebSocket channel
 
-### 🗂️ Best-practice Project Structure
 
-```
-app/
-  ├── api/
-  │     ├── auth.py
-  │     ├── books.py
-  │     ├── notifications.py
-  │     ├── roles.py
-  │     └── users.py
-  ├── core/
-  │     ├── config.py
-  │     ├── security.py
-  │     └── jwt.py
-  ├── db/
-  │     ├── database.py
-  │     ├── models.py
-  │     └── migrations/
-  ├── schemas/
-  ├── services/
-  │     ├── auth.py
-  │     ├── books.py
-  │     ├── notifications.py
-  │     ├── users.py
-  │     └── roles.py
-  ├── websocket/
-  │     └── manager.py
-  └── main.py
-```
 
 ---
 
@@ -78,8 +50,8 @@ app/
 ### **1. Clone the repo**
 
 ```bash
-git clone https://github.com/yourusername/libmanager.git
-cd libmanager
+git clone https://github.com/charithmadhuranga/Library-Management-System.git
+cd Library-Management-System
 ```
 
 ### **2. Create a virtual environment**
