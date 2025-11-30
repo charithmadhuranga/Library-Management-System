@@ -64,11 +64,13 @@ source .venv/bin/activate
 ### **3. Install dependencies**
 
 ```bash
-pip install -r requirements.txt
+uv venv
+source .venv/bin/activate
+uv sync
 ```
 
 ### **4. Environment variables**
-
+#### if u want to use sqlitedb u didnt need to create this just run the application
 Create `.env`:
 
 ```
@@ -81,7 +83,7 @@ ACCESS_TOKEN_EXPIRE_MINUTES=30
 ---
 
 ## 🗃️ Run Database Migrations
-
+### if using sqlitedb u didnt need this
 Using Alembic:
 
 ```bash
