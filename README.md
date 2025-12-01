@@ -57,15 +57,14 @@ cd Library-Management-System
 ### **2. Create a virtual environment**
 
 ```bash
-python3 -m venv .venv
+uv venv
 source .venv/bin/activate
 ```
 
 ### **3. Install dependencies**
 
 ```bash
-uv venv
-source .venv/bin/activate
+
 uv sync
 ```
 
